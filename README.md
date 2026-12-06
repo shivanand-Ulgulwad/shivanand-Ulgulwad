@@ -10,11 +10,18 @@
 
 ## 🛠️ Tech stack
 
-**Backend:** Java 21, Spring Boot 3, Spring Security, Spring Data JPA, Hibernate, JWT, REST APIs, Swagger / OpenAPI
-**Frontend:** React.js, Redux Toolkit, Tailwind CSS, Axios
-**Database & Tools:** MySQL, Oracle, Flyway, JUnit 5, Mockito, Maven, Git, Postman
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=springsecurity&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwindcss&logoColor=white)
+![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat&logo=junit5&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 
 ## 📫 Contact
 
-📧 shivanandulgulwad@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/shivanand-ulgulwad)
+📧 shivanandulgulwad@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/shivanand-ulgulwad-b954ab290/)
 Open to Java Backend Developer, Full Stack Java Developer and Software Engineer roles.
