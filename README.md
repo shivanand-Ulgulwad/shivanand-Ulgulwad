@@ -13,7 +13,7 @@ Currently pursuing my MCA at Shoolini University while building production-style
 | Project | What it does | Stack |
 |---|---|---|
 | **ShopLedger** | Multi-tenant billing and inventory API with RBAC and tenant isolation | Java 21, Spring Boot 3, Spring Security, JWT, JPA, MySQL, Flyway, JUnit 5, Mockito |
-| **E-Commerce Backend** ([Live API]()) | 25+ endpoint REST API for products, cart and orders, with transactional order placement | Spring Boot, Spring Security, JWT, Hibernate, MySQL, Render |
+| **E-Commerce Backend** ([Live API](https://e-commerce-springboot-backend-1.onrender.com/Ecommerce/products)) | 25+ endpoint REST API for products, cart and orders, with transactional order placement | Spring Boot, Spring Security, JWT, Hibernate, MySQL, Render |
 | **Smart Employee Management System** | Full-stack HR app with Admin and Employee roles, dashboard, search and pagination | React.js, Redux Toolkit, Tailwind CSS, Spring Boot, MySQL |
 
 > Replace `#` above with your real Live API link and add each repo link on the project names.
