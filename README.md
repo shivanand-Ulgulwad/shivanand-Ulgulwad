@@ -23,5 +23,7 @@
 
 ## 📫 Contact
 
-📧 shivanandulgulwad@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/shivanand-ulgulwad-b954ab290/)
+📧 shivanandulgulwad@gmail.com 
+· 💼 [LinkedIn](https://www.linkedin.com/in/shivanand-ulgulwad-b954ab290/)
+
 Open to Java Backend Developer, Full Stack Java Developer and Software Engineer roles.
